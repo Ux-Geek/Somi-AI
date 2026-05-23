@@ -1,0 +1,6 @@
+{
+  "name": "Somi: Academic Confidence Prep",
+  "description": "An emotionally intelligent academic companion that builds visual confidence, tracks study streaks, offers mock CBT simulation, and bridges parent-student anxiety for WAEC, JAMB, and IELTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
